@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form</title>
+    </head>
+    <body>
+        <form>
+            Nama depan : <input type="text"><br>
+            Nama belakang : <input type="text"><br>
+            Password : <input type="password"><br>
+
+            <h4>WNI:Radio button</h4>
+            <input type="Radio" name="WNI" value="ya"><label for="ya">ya</label><br>
+            <input type="Radio" name="WNI" value="tidak"><label for="tidak">tidak</label><br>
+            
+            <h4>Musik favorit:Checkbox</h4>
+            <input type="checkbox" name="musik" value="Dangdut"><label for="Dangdut">dangdut</label><br>
+            <input type="checkbox" name="musik" value="Jazz"><label for="Jazz">jazz</label><br>
+            
+            <h4>Dropdown list</h4>
+            <select name="pekerjaan">
+                <option value="mahasiswa">mahasiswa</option>
+                <option value="wirausaha">wirausaha</option>
+            </select>
+
+            <h4>Uploud file</h4>
+            <input type="file" name="foto" value="uploud_foto"><br>
+
+            <input type="submit" name="submit" value="submit">
+
+            <br>
+            <!-- <label for="nilai"></label> -->
+            <input type="number" name="nilai" min="1" max="4">
+            <input type="submit" value="Kirim">
+        </form>
+    </body>
+</html>

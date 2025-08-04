@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+        <!-- ini css syntax -->
+        <style>
+            /* Macam macam selector */
+            /* elemen */
+            p,h2,h3,h4 {  
+                color: rgb(82, 37, 195);
+                text-align: left;
+            }
+            /* id */
+            #header{  
+                color: rgb(85, 23, 9);
+                text-align: left;
+            }
+            /* class */
+            /* penggunaan .nama-class akan mempengaruhi semua class */
+            .large {
+                font-size: 150%;
+            }
+            /*elemen dan class */
+            /* hanya akan mempengaruhi elemen dan class yang sama */
+            p.center {  
+                color: rgb(9, 107, 50);
+                text-align: center;
+            }
+            /* (*) akan Mempengaruhi semua elemen dalam page */
+        </style>
+        <title>CSS syntax</title>
+        <link rel="icon" href="image/css-icon.jpeg">
+    </head>
+    <boy>
+        <h1 id="header">Judul</h1><hr>
+        <h3 id="header">style menggunakan id</h3><hr>
+        
+        <p class="center">style menggunakan class</p>
+        <p class="center large">style menggunakan 2 class</p><hr>
+        
+        <h1>Gabungan beberapa elemen dalam satu style</h1>
+        <h2>Ini header</h2>
+        <h3>Ini header</h2>
+        <h4>Ini header</h2>
+        <p>Ini paragraf</p><hr>
+    </boy>
+</html>
